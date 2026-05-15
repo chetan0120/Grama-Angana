@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- INTERNET -->
+    <uses-permission
+        android:name="android.permission.INTERNET" />
+
+    <!-- CAMERA -->
+    <uses-permission
+        android:name="android.permission.CAMERA" />
+
+    <!-- STORAGE -->
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+    <application
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.GramaAngana">
+
+        <!-- AI ASSISTANT -->
+        <activity
+            android:name=".AIAssistantActivity"
+            android:exported="false" />
+
+        <!-- EVENTS -->
+        <activity
+            android:name=".EventsActivity"
+            android:exported="false" />
+
+        <!-- MARKET PRICES -->
+        <activity
+            android:name=".MarketPricesActivity"
+            android:exported="false" />
+
+        <!-- FARMING ADVICE DETAILS -->
+        <activity
+            android:name=".AdviceDetailsActivity"
+            android:exported="false" />
+
+        <!-- FARMING ADVICE -->
+        <activity
+            android:name=".FarmingAdviceActivity"
+            android:exported="false" />
+
+        <!-- SCHEME DETAILS -->
+        <activity
+            android:name=".SchemeDetailsActivity"
+            android:exported="false" />
+
+        <!-- GOVERNMENT SCHEMES -->
+        <activity
+            android:name=".GovernmentSchemesActivity"
+            android:exported="false" />
+
+        <!-- BOOK HALL -->
+        <activity
+            android:name=".BookHallActivity"
+            android:exported="false" />
+
+        <!-- MAIN SCREEN -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <!-- PROFILE -->
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false" />
+
+        <!-- REGISTER -->
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false" />
+
+        <!-- FORGOT PASSWORD -->
+        <activity
+            android:name=".ForgotPasswordActivity"
+            android:exported="false" />
+
+        <!-- LOGIN -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+
+            <intent-filter>
+
+                <action
+                    android:name="android.intent.action.MAIN" />
+
+                <category
+                    android:name="android.intent.category.LAUNCHER" />
+
+            </intent-filter>
+
+        </activity>
+
+    </application>
+
+</manifest>

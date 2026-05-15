@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "375335851395",
+    "firebase_url": "https://grama-angana-6713b-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "grama-angana-6713b",
+    "storage_bucket": "grama-angana-6713b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:375335851395:android:3525ae23496f20b54592b6",
+        "android_client_info": {
+          "package_name": "com.gramaangana.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "375335851395-favqmm94gerrftk1sjtlshtjfv90a305.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.gramaangana.app",
+            "certificate_hash": "b0f16beea6beff1a7fab9cdb0984d82e8a458889"
+          }
+        },
+        {
+          "client_id": "375335851395-6c1q92nu8obn4dfballt222p1qrb70iq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByX_8gWfbsCQ90fRMWGbVNnTrtMy2D7z8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "375335851395-6c1q92nu8obn4dfballt222p1qrb70iq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
